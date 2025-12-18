@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz 游戏</title>
+    <link rel = "stylesheet" href = "style.css" />
+</head>
+<body>
+    <div class = "container">
+        <div class = "screen active" id = "start-screen">
+            <h1>Quiz 时间!</h1>
+            <p>通过这些问题测试你的知识!</p>
+            <button id = "start-btn">开始测验</button>
+            <button id = "logout-btn" style="margin-top: 10px; background-color: #6c757d;">退出登录</button>
+        </div>
+
+        <div class="screen" id = "quiz-screen">
+            <div class = "quiz-header">
+                <h2 id = "question-text">问题在这里</h2>
+                <div class="quiz-info">
+                    <p>问题<span id = "current-question">1</span>of <span id = "total-questions">5</span>
+                    </p>
+                    <p>得分: <span id = "score">0</span></p>
+                </div>
+            </div>
+            <div class="answers-container" id ="answers-container">
+                <!--
+                <button class="answer-btn" data-correct="true/false">Answer Text 1</button>
+                <button class="answer-btn" data-correct="true/false">Answer Text 2</button>
+                <button class="answer-btn" data-correct="true/false">Answer Text 3</button>
+                <button class="answer-btn" data-correct="true/false">Answer Text 4</button>
+                -->
+            </div>
+
+            <div class="progress-bar">
+                <div id = "progress" class = "progress"></div>
+            </div>
+        </div>
+
+        <div class = "screen" id = "result-screen">
+            <h1>测验结果!</h1>
+            <div class="result-info">
+                <p>你的得分是 <span id = "final-score">0</span> 分，总共 <span id = "max-score">5</span> 分</p>
+                <div id = "result-message">
+                    
+                </div>
+            </div>
+
+            <button id = "restart-btn">重新开始测验</button>
+            <button id = "back-to-home-btn" style="margin-top: 10px; background-color: #6c757d;">返回首页</button>
+        </div>
+        
+    </div>   
+    <script src = "script.js"></script>
+</body>
+</html>
